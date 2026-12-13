@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Penalty Kings</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23c9ff35' d='M4 4h7v24H4zm10 5h7v19h-7zm10-5h5v24h-5z'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div>
+            <h1>PENALTY KINGS</h1>
+            <p>Night Stadium</p>
+          </div>
+        </div>
+        <div class="round-badge" id="roundBadge">
+          <span>ROUND</span>
+          <strong id="roundNumber">1 / 5</strong>
+        </div>
+      </header>
+
+      <section class="scoreboard" aria-label="Scoreboard">
+        <div class="team-card player-card">
+          <div class="crest player-crest">P<span>FC</span></div>
+          <div class="team-name"><span>YOU</span><strong id="playerScore">0</strong></div>
+        </div>
+        <div class="score-divider">—</div>
+        <div class="team-card ai-card">
+          <div class="team-name"><strong id="aiScore">0</strong><span>RIVO AI</span></div>
+          <div class="crest ai-crest">R<span>FC</span></div>
+        </div>
+      </section>
+
+      <section class="stadium" id="stadium">
+        <div class="stadium-lights"></div>
+        <div class="crowd crowd-top"></div>
+        <div class="goal">
+          <div class="net"></div>
+          <div class="keeper" id="keeper">
+            <div class="head"></div>
+            <div class="body"><i></i></div>
+            <div class="arm left-arm"></div>
+            <div class="arm right-arm"></div>
+            <div class="leg left-leg"></div>
+            <div class="leg right-leg"></div>
+          </div>
+        </div>
+        <div class="pitch">
+        </div>
+        <div class="ball-shadow" id="ballShadow"></div>
+        <div class="ball" id="ball"><span></span></div>
+        <div class="result-banner" id="resultBanner">
+          <span id="resultLabel">GOAL!</span>
+          <small id="resultDetail">Top corner</small>
+        </div>
+      </section>
+
+      <section class="controls" id="controls">
+        <div class="instruction">
+          <span id="turnLabel">YOUR TURN</span>
+          <p id="turnHint">Choose where to place your shot</p>
+        </div>
+        <div class="aim-grid" id="aimGrid" role="group" aria-label="Shot direction">
+          <button class="aim-button" data-aim="top-left" aria-label="Shoot top left"><span>↖</span></button>
+          <button class="aim-button" data-aim="top-center" aria-label="Shoot top center"><span>↑</span></button>
+          <button class="aim-button" data-aim="top-right" aria-label="Shoot top right"><span>↗</span></button>
+          <button class="aim-button" data-aim="middle-left" aria-label="Shoot left"><span>←</span></button>
+          <button class="aim-button" data-aim="middle-center" aria-label="Shoot center"><span>•</span></button>
+          <button class="aim-button" data-aim="middle-right" aria-label="Shoot right"><span>→</span></button>
+          <button class="aim-button" data-aim="bottom-left" aria-label="Shoot bottom left"><span>↙</span></button>
+          <button class="aim-button" data-aim="bottom-center" aria-label="Shoot bottom center"><span>↓</span></button>
+          <button class="aim-button" data-aim="bottom-right" aria-label="Shoot bottom right"><span>↘</span></button>
+        </div>
+        <button class="play-again" id="playAgain" type="button" hidden>PLAY AGAIN <span>↻</span></button>
+      </section>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
